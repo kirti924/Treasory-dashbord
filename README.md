@@ -89,4 +89,4 @@ Streamlit Community Cloud cannot host this app, because it is no longer a Stream
 ## Notes
 
 - Desktop notifications only appear while the page is open in a browser tab.
-- The holiday calendar (`HOLIDAYS_2026`) and default horizon (31-Dec-2026) in `engine.py` are for 2026. Update them for later years.
+- The holiday calendar in `engine.py` covers 2026 (`HOLIDAYS_2026`) and 2027 (`HOLIDAYS_2027`); the default horizon is 31-Dec-2027. The 2027 list is tentative until RBI / NSE publish theirs: check the dates marked (?). For 2028, add a `HOLIDAYS_2028` list to `HOLIDAYS` and move the horizon.
